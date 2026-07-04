@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Pending archive per internal-devops RFC 0024 P4.4** — raw vendored
+> third-party library (YAPP box generator, MIT upstream) with no Yantra4D
+> manifest integration and no CI; dormant since its 2026-02-22 import.
+> Retained read-only pending the owner's archive action.
+
 # YAPP_Box
 Yet Another Parametric Projectbox generator
 
